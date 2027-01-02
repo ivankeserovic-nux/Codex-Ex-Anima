@@ -1,1 +1,0 @@
-function createDynamics({grip,structures,tiles}){const vehicles={factor(mat){return Math.max(.45,grip(mat)**1.35)},tram(){return structures.rail}};const characters={pace(a){const m=tiles.at(a.x,a.y);return a.onBike?.68+.32*vehicles.factor(m):.78+.22*grip(m)},response(mat,bike){return bike?vehicles.factor(mat):.64+.36*grip(mat)}};return{vehicles,characters}}export{createDynamics};
