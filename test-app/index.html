@@ -1,0 +1,106 @@
+<!doctype html><html lang="it"><head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src data:; media-src blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#090c16"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="mobile-web-app-capable" content="yes"><title>Codex ex Anima | Conchiglia 1.3.0 α2</title><link rel="stylesheet" href="./style-479687aa6787.css">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ai/clients.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ai/grid.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ai/navigation.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ai/opponent.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ai/routines.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ai/spatial.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/animation/atlas.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/animation/fallback.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/animation/hero.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/animation/motion.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/animation/renderer.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/animation/skeleton.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/audio/synth.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/core/loop.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/core/saves.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/core/session.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/core/simulation.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/core/state.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/core/viewport.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/core/world.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/data/life.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/data/lots.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/data/people.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/economy/hotels.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/economy/pawnshop.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/environment/calendar.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/environment/weather.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/gameplay/actions.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/gameplay/appointments.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/gameplay/dialogue.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/gameplay/inventory.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/gameplay/ruggine.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/gameplay/shops.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/gameplay/studio.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/gameplay/targets.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/gameplay/travel.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/gameplay/workshop.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/physics/collisions.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/physics/geometry.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/physics/locomotion.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/physics/traction.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/render/actors.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/render/buildings.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/render/canvas.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/render/gardens.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/render/lighting.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/render/particles.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/render/scene.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/render/streets.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/render/terrain.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/atlas.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/audio.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/dialogs.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/editorMenu.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/gamepad.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/input.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/journal.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/layout.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/options.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/performance.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/studio.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/target.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/ui/touch.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/vehicles/bicycle.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/vehicles/transit.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/world/businesses.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/world/district.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/world/furniture.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/world/landmarks.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/world/materials.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/world/places.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/world/registry.js">
+<link rel="modulepreload" href="./modules-e6992c7dace4/world/roads.js"></head><body><canvas id="game"></canvas><div id="ui"><div id="top"><div id="needs"><div class="status-time">☀ <span>GIORNO <b id="day">1</b> · <span id="seasonIcon" aria-hidden="true">🍃</span> <span id="season">PRIMAVERA</span></span><b id="clock">08:00</b></div><div class="status-row"><span>♥ SALUTE</span><b><span id="health">100</span>%</b></div><div class="status-row"><span>◈ FAME</span><b><span id="hunger">10</span>%</b></div><div class="status-row"><span>☾ RIPOSO</span><b><span id="energy">90</span>%</b></div><button id="mapQuick" type="button" disabled title="Esplora la città per sbloccare la mappa">🗺 MAPPA 🔒</button><div class="status-house">⌂ <span id="housing">Senza casa</span></div><div class="status-row">🟡 <span id="hudMoney">12</span></div></div><div id="mini">🟡 <span id="money">12</span> · <span id="task">Trova lavoro</span></div><button id="barBack" type="button" aria-label="Scorri barra">❯</button></div><button id="settingsToggle" type="button" aria-label="Apri impostazioni" aria-expanded="false" aria-controls="settingsMenu">⚙️</button><div id="settingsMenu" hidden><div class="settingsTitle">IMPOSTAZIONI <button id="settingsClose" type="button" aria-label="Chiudi impostazioni">✕</button></div><button id="gameStats" type="button">STATISTICHE DI GIOCO</button><button id="exportSave" type="button">💾 SALVA FILE</button><button id="importSave" type="button">📂 CARICA FILE</button><button id="fullscreen" type="button">⛶ SCHERMO</button><button id="exitGame" type="button">⏻ ESCI DAL GIOCO</button><div id="audioSettings" class="audioSettings"><div class="audioTitle">🔊 AUDIO <button id="audioMute" type="button">DISATTIVA</button><button id="audioTest" type="button" style="padding:5px 7px;font-size:10px">▶ PROVA SUONO</button><span id="audioStatus" role="status" style="font-size:10px;color:#f7d6bb">Non avviato</span></div><label>Generale <input data-audio="master" type="range" min="0" max="100" value="65"></label><label>Musica <input data-audio="music" type="range" min="0" max="100" value="28"></label><label>Effetti <input data-audio="sfx" type="range" min="0" max="100" value="65"></label><label>Ambiente <input data-audio="ambient" type="range" min="0" max="100" value="30"></label></div><label class="speedLabel" for="timeSpeed">TEMPO <b id="timeSpeedValue">1×</b></label><input id="timeSpeed" type="range" min="0" max="4" step="1" value="1" aria-label="Velocità tempo"><input id="saveFile" type="file" accept=".json,application/json"><div id="saveStatus" role="status"></div></div><button id="inventoryQuick" type="button" aria-label="Apri zaino">🎒</button><button id="journalQuick" type="button" aria-label="Apri diario">📓 <span id="journalBadge" hidden></span></button><button id="recenterCamera" type="button" hidden aria-label="Ritorna a Chicco" title="Ritorna al personaggio">⌖ <span>CHICCO</span></button><div id="zoomPanel"><label for="zoomSlider">ZOOM</label><input id="zoomSlider" type="range" min="30" max="255" step="5" value="150" aria-label="Zoom della visuale"><span id="zoomValue">150%</span></div><div id="installTip"><button id="tipClose">✕</button><button type="button" id="tipHide">Non mostrare più!</button><strong>Schermo intero su iPhone</strong><p>Safari non permette a un sito di nascondere forzatamente la barra delle schede. Tocca Condividi → Aggiungi alla schermata Home, poi avvia il gioco dalla nuova icona. Funziona sia in verticale sia in orizzontale.</p></div><aside id="businessCard" hidden aria-live="off"></aside><div id="targetBar"><button id="targetPrev" type="button">◀</button><span id="targetName">Nessun bersaglio</span><button id="targetNext" type="button">▶</button></div><div id="hint" aria-hidden="true">WASD · E interagisci · SPAZIO salta</div><div id="joy"><div id="stick"></div><div id="joyCenterTarget" hidden aria-hidden="true">⌖</div></div><div id="actions"><button id="jump" class="skill">SALTO</button><button id="fight" class="skill">COMBATTI</button><button id="useItem" class="skill" type="button">USA</button><button id="tattoo" class="skill" type="button" hidden>TATUA</button><button id="act" class="skill" type="button" hidden aria-label="Interagisci" title="Interagisci">💬</button><button id="beg" class="skill" type="button" hidden>ELEMOSINA</button></div><div id="dialog"><strong id="who"></strong><p id="say"></p><div id="choices"></div><button id="close">CHIUDI</button></div><div id="intro"><main id="startMenu">
+<h1>CODEX EX ANIMA</h1>
+<p>Torino · Quartiere Conchiglia</p>
+<button id="start" type="button">Nuovo gioco</button>
+<button id="loadGame" type="button">Carica partita</button>
+<button id="gameOptions" type="button">Opzioni gioco</button>
+<div id="menuStatus" role="status"></div>
+</main></div></div><button id="devMapOpen" type="button">🗺 EDITOR BOZZA</button>
+<section id="devMapEditor" hidden aria-label="Editor mappa sperimentale">
+<header><strong>EDITOR MAPPA · city_development</strong><button id="devMapClose" type="button">✕ CHIUDI</button></header>
+<small>Modifica soltanto la bozza. La città giocabile resta invariata. Trascina un edificio o usa i campi numerici.</small>
+<div class="devActions"><button id="devMapReset" type="button">Ripristina bozza</button><button id="devMapExport" type="button">Esporta JSON</button><button id="devMapImport" type="button">Importa JSON</button><input id="devMapFile" type="file" accept=".json,application/json" hidden></div>
+<div class="devActions" id="devMapTerrainTools">
+<label>Strumento <select id="devMapTool"><option value="buildings">Edifici</option><option value="roads">Strade</option><option value="nodes">Nodi percorsi</option></select></label>
+<label>Asse strada <select id="devRoadAxis"><option value="horizontal">Orizzontale</option><option value="vertical">Verticale</option></select></label>
+<label>Strada <select id="devRoadSelect"></select></label>
+<button type="button" id="devRoadAdd">+ Strada</button><button type="button" id="devRoadRemove">− Strada</button>
+<button type="button" id="devNodeAdd">+ Nodo al centro</button><button type="button" id="devNodeRemove">− Nodo selezionato</button>
+</div><small id="devTerrainHint">Edifici: trascina per spostare. Strade: seleziona e trascina; usa i campi X/Y e larghezza/altezza. Nodi: tocca la mappa per aggiungere, tocca un nodo per selezionarlo.</small>
+<div class="devZoomBar" aria-label="Zoom mappa editor"><button type="button" id="devZoomOut">−</button><input id="devZoomRange" type="range" min="100" max="800" step="25" value="100" aria-label="Zoom editor"><button type="button" id="devZoomIn">+</button><button type="button" id="devZoomFit">ADATTA</button><span id="devZoomLabel">100%</span><small>Trascina lo sfondo per spostare la visuale</small></div>
+<div class="devLayout"><canvas id="devMapCanvas" width="900" height="600" aria-label="Anteprima edifici della bozza"></canvas><aside>
+<label id="devBuildingLabel">Edificio<select id="devMapSelect"></select></label>
+<label>X<input id="devMapX" type="number" step="1"></label><label>Y<input id="devMapY" type="number" step="1"></label>
+<label>Larghezza<input id="devMapW" type="number" min="10" step="1"></label><label>Altezza<input id="devMapH" type="number" min="10" step="1"></label>
+<label>Ingresso<select id="devMapSide"><option value="south">Sud</option><option value="north">Nord</option><option value="east">Est</option><option value="west">Ovest</option></select></label>
+<label>Posizione ingresso (0–1)<input id="devMapOffset" type="number" min="0" max="1" step="0.05"></label>
+<p id="devMapStatus" role="status">Pronto.</p></aside></div>
+</section>
+
+<script type="module" src="./modules-e6992c7dace4/entry.js"></script></body></html>
+
+
